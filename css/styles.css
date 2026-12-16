@@ -525,41 +525,44 @@ a:focus-visible {
 
   .hero__inner {
     padding: 24px 16px 40px;
-    gap: 32px;
-  }
-
-  .hero__text {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 18px;
   }
 
+  .hero__text {
+    display: contents;
+  }
+
+  .hero__media {
+    order: 2;
+    flex-basis: auto;
+    width: 100%;
+  }
+
+  .hero__logo {
+    max-width: 112px;
+  }
+
   .eyebrow {
+    order: 1;
     font-size: 12px;
     letter-spacing: 0.1em;
   }
 
   .hero__title {
+    order: 3;
     line-height: 1.1;
   }
 
   .hero__lead {
+    order: 4;
     font-size: 17px;
   }
 
   .hero__actions {
+    order: 5;
     flex-direction: column;
-  }
-
-  .hero__actions .btn {
-    width: 100%;
-    padding: 0 16px;
-  }
-
-  .hero__media {
-    flex-basis: 100%;
-  }
-
-  .hero__logo {
-    max-width: min(100%, 340px);
   }
 
   .menu {
