@@ -269,7 +269,7 @@ a:focus-visible {
 .menu__note {
   margin: 12px 0 24px;
   color: var(--muted);
-  font-size: 15px;
+  font-size: 12px;
   line-height: 1.5;
 }
 
@@ -340,6 +340,7 @@ a:focus-visible {
 }
 
 .menu-more {
+  position: relative;
   display: flex;
   grid-column: 1 / -1;
   align-items: center;
@@ -365,6 +366,15 @@ a:focus-visible {
   color: var(--muted);
   font-size: 15px;
   line-height: 1.5;
+}
+
+.menu-more__card-link {
+  display: none;
+}
+
+.menu-more__text-link {
+  text-decoration: none;
+  display: inline;
 }
 
 @container menu (width < 940px) {
@@ -438,6 +448,18 @@ a:focus-visible {
     color: var(--peach);
     font-size: 15px;
     line-height: 1.5;
+  }
+
+  .menu-more__card-link {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    border-radius: 18px;
+  }
+
+  .menu-more__text-link {
+    display: inline;
   }
 
   .menu-carousel__controls {
