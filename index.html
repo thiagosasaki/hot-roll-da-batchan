@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hot Roll da Batchan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <!--
+      <header class="site-header">
+        <div class="brand">Hot Roll da Batchan</div>
+      </header>
+      -->
+
+      <section class="hero__inner">
+        <div class="hero__text">
+          <div class="eyebrow">HOT ROLL DA BATCHAN</div>
+          <h1 class="hero__title">Um pedacinho do Japão na porta da sua casa!</h1>
+          <p class="hero__lead">A verdadeira culinária japonesa chegou no interior.</p>
+          <div class="hero__actions">
+            <a class="btn btn--light" data-delivery-link>
+              Faça seu pedido
+            </a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img class="hero__logo" src="img/logo.jpg" alt="Logo do Hot Roll da Batchan">
+        </div>
+      </section>
+    </div>
+
+    <section class="menu" aria-labelledby="menu-title">
+      <div class="menu__inner">
+        <h2 class="menu__title" id="menu-title">Cardápio demonstrativo</h2>
+        <p class="menu__note">Itens e imagens ilustrativos; não representam o cardápio real.</p>
+        <div class="menu-carousel" data-menu-carousel>
+          <div class="menu__grid" id="menu-gallery" role="region" aria-label="Imagens demonstrativas do cardápio" data-menu-track>
+            <article class="menu-card" data-menu-slide>
+              <img class="menu-card__image" src="img/menu-item-01.jpg" alt="Imagem demonstrativa de hot rolls" width="640" height="640" loading="lazy">
+              <div class="menu-card__body">
+                <h3 class="menu-card__title">Hot roll</h3>
+              </div>
+            </article>
+            <article class="menu-card" data-menu-slide>
+              <img class="menu-card__image" src="img/menu-item-02.jpg" alt="Imagem demonstrativa de makis" width="640" height="640" loading="lazy">
+              <div class="menu-card__body">
+                <h3 class="menu-card__title">Maki</h3>
+              </div>
+            </article>
+            <article class="menu-card" data-menu-slide>
+              <img class="menu-card__image" src="img/menu-item-03.jpg" alt="Imagem demonstrativa de nigiri" width="640" height="640" loading="lazy">
+              <div class="menu-card__body">
+                <h3 class="menu-card__title">Nigiri</h3>
+              </div>
+            </article>
+            <article class="menu-card" data-menu-slide>
+              <img class="menu-card__image" src="img/menu-item-04.jpg" alt="Imagem demonstrativa de temaki" width="640" height="640" loading="lazy">
+              <div class="menu-card__body">
+                <h3 class="menu-card__title">Temaki</h3>
+              </div>
+            </article>
+            <article class="menu-more" data-menu-slide>
+              <h3 class="menu-more__title">E muito mais...</h3>
+              <p class="menu-more__text">Confira o cardápio completo pelo delivery.</p>
+            </article>
+          </div>
+          <div class="menu-carousel__controls" role="group" aria-label="Controles do carrossel">
+            <button class="menu-carousel__button" type="button" aria-label="Imagem anterior" aria-controls="menu-gallery" data-carousel-prev disabled>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
+            </button>
+            <span class="menu-carousel__status" aria-live="polite" aria-atomic="true" data-carousel-status>1 de 5</span>
+            <button class="menu-carousel__button" type="button" aria-label="Próxima imagem" aria-controls="menu-gallery" data-carousel-next>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="info">
+      <div class="info__block">
+        <h2 class="info__title">Horário de atendimento</h2>
+        <p class="info__text">Segunda à sexta: 19:00 às 22:30<br>Sábado: 19:00 às 23:00</p>
+      </div>
+      <div class="info__block">
+        <h2 class="info__title">Onde estamos</h2>
+        <p class="info__text">Birigui-SP</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="contact__inner">
+        <h2 class="contact__title">Fale com a gente</h2>
+
+        <a class="channel" data-delivery-link>
+          <span class="channel__icon channel__icon--accent">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg>
+          </span>
+          <span class="channel__body">
+            <span class="channel__title">Cardápio e delivery</span>
+            <span class="channel__text">Peça online e receba no conforto da sua casa</span>
+          </span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B4A3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+        </a>
+
+        <a class="channel" data-instagram-link>
+          <span class="channel__icon channel__icon--ink">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"></circle></svg>
+          </span>
+          <span class="channel__body">
+            <span class="channel__title">@HotRolldaBatchan</span>
+            <span class="channel__text">Segue a gente para saber das novidades e promoções</span>
+          </span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B4A3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+        </a>
+
+        <a class="channel" data-whatsapp-link>
+          <span class="channel__icon channel__icon--whatsapp">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l1.6-4.7A8.5 8.5 0 1 1 8 19.6L3 21z"></path><path d="M9 10c0 3 2 5 5 5l1.5-1.5-2-1-1 .8c-.8-.4-1.5-1.1-1.9-1.9l.8-1-1-2L9 10z"></path></svg>
+          </span>
+          <span class="channel__body">
+            <span class="channel__title">Ficou com alguma dúvida?</span>
+            <span class="channel__text">Estamos disponíveis no WhatsApp para te ajudar</span>
+          </span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B4A3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2026 Hot Roll da Batchan. Todos os direitos reservados.
+  </footer>
+  <script>
+    const deliveryUrl = 'https://linktr.ee/hotrolldabatchan';
+    const whatsappUrl = 'https://wa.me/5518998147505';
+    const instagramUrl = 'https://instagram.com/HotRolldaBatchan';
+
+    document.querySelectorAll('a[data-delivery-link]').forEach((link) => {
+      link.setAttribute('href', deliveryUrl);
+    });
+
+    document.querySelectorAll('a[data-whatsapp-link]').forEach((link) => {
+      link.setAttribute('href', whatsappUrl);
+    });
+
+    document.querySelectorAll('a[data-instagram-link]').forEach((link) => {
+      link.setAttribute('href', instagramUrl);
+    });
+
+    const menuCarousel = document.querySelector('[data-menu-carousel]');
+
+    if (menuCarousel) {
+      const menuTrack = menuCarousel.querySelector('[data-menu-track]');
+      const menuSlides = [...menuCarousel.querySelectorAll('[data-menu-slide]')];
+      const previousButton = menuCarousel.querySelector('[data-carousel-prev]');
+      const nextButton = menuCarousel.querySelector('[data-carousel-next]');
+      const carouselStatus = menuCarousel.querySelector('[data-carousel-status]');
+      let currentSlide = 0;
+      let scrollUpdateTimeout;
+
+      const updateControls = () => {
+        carouselStatus.textContent = `${currentSlide + 1} de ${menuSlides.length}`;
+        previousButton.disabled = currentSlide === 0;
+        nextButton.disabled = currentSlide === menuSlides.length - 1;
+      };
+
+      const updateCurrentSlide = () => {
+        const trackLeft = menuTrack.getBoundingClientRect().left;
+        currentSlide = menuSlides.reduce((closestIndex, slide, index) => {
+          const closestDistance = Math.abs(menuSlides[closestIndex].getBoundingClientRect().left - trackLeft);
+          const slideDistance = Math.abs(slide.getBoundingClientRect().left - trackLeft);
+          return slideDistance < closestDistance ? index : closestIndex;
+        }, 0);
+        updateControls();
+      };
+
+      const goToSlide = (index) => {
+        currentSlide = Math.max(0, Math.min(index, menuSlides.length - 1));
+        updateControls();
+
+        const slideLeft = menuSlides[currentSlide].getBoundingClientRect().left - menuTrack.getBoundingClientRect().left + menuTrack.scrollLeft;
+        const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+        menuTrack.scrollTo({ left: slideLeft, behavior });
+      };
+
+      previousButton.addEventListener('click', () => goToSlide(currentSlide - 1));
+      nextButton.addEventListener('click', () => goToSlide(currentSlide + 1));
+      menuTrack.addEventListener('scroll', () => {
+        window.clearTimeout(scrollUpdateTimeout);
+        scrollUpdateTimeout = window.setTimeout(updateCurrentSlide, 120);
+      }, { passive: true });
+      window.addEventListener('resize', updateCurrentSlide);
+      updateCurrentSlide();
+    }
+  </script>
+</body>
+</html>
